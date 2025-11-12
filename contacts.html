@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Котакинет</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Котакинет</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">О компании</a></li>
+                    <li class="nav-item"><a class="nav-link" href="team.html">Команда</a></li>
+                    <li class="nav-item"><a class="nav-link" href="products.html">Тарифы</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-primary text-white py-4">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Контакты</h1>
+            <p class="lead mb-0">Свяжитесь с нами удобным способом</p>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <h3 class="mb-4">Контактная информация</h3>
+                    
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0">
+                            <div class="bg-primary rounded-circle p-2 text-white me-3">
+                                <span>📞</span>
+                            </div>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h6>Телефон</h6>
+                            <p class="mb-0">+7 747 316 0935<br>Бесплатно по Казахстану</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0">
+                            <div class="bg-success rounded-circle p-2 text-white me-3">
+                                <span>📧</span>
+                            </div>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h6>Email</h6>
+                            <p class="mb-0">info@kotakinet.com<br>support@kotakinet.com</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="flex-shrink-0">
+                            <div class="bg-warning rounded-circle p-2 text-white me-3">
+                                <span>🏢</span>
+                            </div>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h6>Адрес</h6>
+                            <p class="mb-0">г. Алматы, ​12-й микрорайон, 19а<br>БЦ "Котакинет"</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <div class="bg-info rounded-circle p-2 text-white me-3">
+                                <span>🕒</span>
+                            </div>
+                        </div>
+                        <div class="flex-grow-1">
+                            <h6>График работы</h6>
+                            <p class="mb-0">Офис: Пн-Пт 9:00-18:00<br>Поддержка: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <h3 class="mb-4">Форма обратной связи</h3>
+                    <div class="card shadow border-0">
+                        <div class="card-body p-4">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="name" class="form-label">Имя</label>
+                                        <input type="text" class="form-control" id="name" placeholder="Ваше имя" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Телефон</label>
+                                        <input type="tel" class="form-control" id="phone" placeholder="+7 (XXX) XXX-XX-XX" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="subject" class="form-label">Тема</label>
+                                        <select class="form-select" id="subject" required>
+                                            <option value="">Выберите тему</option>
+                                            <option value="connection">Подключение интернета</option>
+                                            <option value="support">Техническая поддержка</option>
+                                            <option value="billing">Вопросы по оплате</option>
+                                            <option value="other">Другое</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Сообщение</label>
+                                        <textarea class="form-control" id="message" rows="4" placeholder="Ваше сообщение..." required></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="agree" required>
+                                            <label class="form-check-label" for="agree">
+                                                Соглашаюсь с обработкой персональных данных
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg px-4">Отправить сообщение</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Наши офисы</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-primary rounded-circle p-3 d-inline-block mb-3 text-white">
+                                <h5 class="mb-0">Ц</h5>
+                            </div>
+                            <h5>Центральный офис</h5>
+                            <p class="text-muted">г. Алматы, ​12-й микрорайон, 19а</p>
+                            <p class="mb-2">Пн-Пт: 9:00-18:00</p>
+                            <p class="mb-0">+7 707 232 4113</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-success rounded-circle p-3 d-inline-block mb-3 text-white">
+                                <h5 class="mb-0">С</h5>
+                            </div>
+                            <h5>Северный филиал</h5>
+                            <p class="text-muted">г. Астана, Кабанбай батыр проспект, 15</p>
+                            <p class="mb-2">Пн-Пт: 9:00-18:00</p>
+                            <p class="mb-0">+7 777 323 3543</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="bg-warning rounded-circle p-3 d-inline-block mb-3 text-white">
+                                <h5 class="mb-0">Ю</h5>
+                            </div>
+                            <h5>Южный филиал</h5>
+                            <p class="text-muted">г. Атырау, Жұбан Молдағалиев көшесі 29</p>
+                            <p class="mb-2">Пн-Пт: 9:00-18:00</p>
+                            <p class="mb-0">+7 747 555 3254</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Мы на карте</h2>
+            <div class="bg-light rounded shadow-sm overflow-hidden" style="height: 400px;">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.776434234862!2d76.912867276761!3d43.235371571069!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3883692f027685ad%3A0x2426740f56437e63!2z0JzQtdC20LTRg9C90LDRgNC-0LTQvdGL0Lkg0YPQvdC40LLQtdGA0YHQuNGC0LXRgiDQuCDQsdCw0LfQvtC5!5e0!3m2!1sru!2skz!4v1700000000000!5m2!1sru!2skz" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Котакинет</h5>
+                    <p>Современный интернет-провайдер для вашего дома</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p>Телефон: +7 747 316 0935</p>
+                    <p>Email: kotakinet@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
